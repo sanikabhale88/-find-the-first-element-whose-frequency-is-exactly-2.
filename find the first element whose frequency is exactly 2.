@@ -1,0 +1,17 @@
+function firstElementWithFreqTwo(arr) {
+    const freq = {};
+
+    for (let num of arr) {
+        freq[num] = (freq[num] || 0) + 1;
+    }
+
+    for (let num of arr) {
+        if (freq[num] === 2) {
+            return num;
+        }
+    }
+    return -1;
+}
+
+console.log(firstElementWithFreqTwo([4, 5, 6, 7, 5, 9, 4, 6, 6])); // 5
+console.log(firstElementWithFreqTwo([1, 2, 3, 4])); // -1
